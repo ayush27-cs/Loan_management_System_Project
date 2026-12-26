@@ -4,7 +4,7 @@ def get_connection():
         host="localhost",
         port=3307,
         user="root",
-        password="root",
+        password="Your Password",
         database="Loan_management_system_db",
     )
 def create_table():
