@@ -9,7 +9,7 @@ A Python web application built with **Streamlit** and **MySQL** to manage, visua
 
 ## Tech Stack
 - **Language:** Python
-- **Frontend / Dashboard:** Streamlit
+- **Frontend / Dashboard:** Streamlit 
 - **Database:** MySQL (`mysql-connector-python`)
 
 ## Project Structure
