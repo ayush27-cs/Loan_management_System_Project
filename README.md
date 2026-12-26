@@ -70,7 +70,7 @@ streamlit run main_app.py
 | Name | Enrollment Number | Role / Contribution |
 | :--- | :--- | :--- |
 | **Ayush Singh Thakur** (`ayush27-cs`) | `0873CS250137` | Coding and other resources |
-| **Aaditya Prasad** | `0873CS2501002` | Database connection |
+| **Aaditya Prasad**  (Aaditya Bari)| `0873CS2501002` | Database connection |
 | **Anmol Meghawat** | `0873CS2501024` | Idea pitching |
 
 ## Acknowledgement & AI Usage
